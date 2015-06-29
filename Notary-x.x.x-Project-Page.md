@@ -72,7 +72,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 #### Sprint 19 
 _(29 Jun 2015 - 10 Jul 2015)_
 
-Goal: the implementation is fully testable with pending merges:
+**Goal: the implementation is fully testable with pending merges:**
   * docker UX is PR-ed
   * docker cli integration of notary library is PR-ed
 
