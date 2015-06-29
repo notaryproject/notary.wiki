@@ -8,7 +8,7 @@
 
 ***
 
-#### Notary Server "Alpha"
+#### Ship Notary Server "Alpha"
   * [X] Release an “alpha” of a local key management tool that can sign and verify binary content.
 
 #### Update the docker client to accommodate signing and verification. 
@@ -18,7 +18,7 @@ The scope of these changes, for the 1.8 Core Release, will be limited to the doc
   * [ ] Updates to the interactions between the CLI and daemon to make use of, and provide, the information necessary to Trust.
   * [ ] Minor updates to the engine to make use of the known content size the Trust system will provide (N.B. the engine is already capable of pull by digest, the Trust system will make this the default way of acquiring content).
 
-#### Notary Server Production
+#### Ship Notary Server Production
   * [ ] Ship and deploy production ready versions of Notary Server and Rufus
 
 ### Sprint Goals
