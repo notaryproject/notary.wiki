@@ -21,6 +21,50 @@ The scope of these changes will be limited to the docker push and docker pull co
 #### Ship Notary Server "Production"
   * [ ] Ship and deploy production ready versions of Notary Server and Rufus
 
+### Low Level Breakdown
+
+#### [gotuf](https://github.com/endophage/gotuf)
+- [X] CRITICAL: Re-enable expiry check in signature verification. It was disabled to test against the PyPI sample.
+- [X] rewrite repo.go 
+- [X] make verifiers configurable for multiple algorithms
+- [X] ~~switch out to a better sql database and remove most of the transactions~~ Users will sign targets. No need for SQL backend any more.
+- [X] ~~fix up dbstore to be more dynamic~~
+- [X] ~~integrate the idea of a caching location for the JSON files separate from the storage location of the unsigned targets~~ No longer required. The server will not deal in unsigned targets metadata.
+- [X] BONUS: add targets delegations, currently not supported
+	
+#### [Notary Server](https://github.com/docker/vetinari)
+- [X] finish up the restart stuff to clean up old connections, possibly just integrate something pre-built
+- [X] garant token authentication
+- [X] integration with rewritten TUF code
+- [X] finish and productionize "trustmanager" (key management client library/binary)
+- [ ] requires timestamping 
+	
+#### [rufus](https://github.com/docker/rufus)
+- [ ] get rid of "TODOALGORITHM"
+- [ ] sort out Diogo's "XXX Remove this before shipping" item(s)
+- [ ] update key ID generation to match TUF methodology.
+	
+#### [docker](https://github.com/docker/docker)
+- [ ] Integration of TUF client
+- [ ] Integration of trustmanager
+- [ ] Updates to client <-> daemon communication to use/support TUF verification and signing
+- [ ] Updates to push and pull commands to do signing and verification of TUF data
+
+#### Cross Repo
+- [ ] unify data types (especially keys) between rufus, vetinari, and go-tuf
+- [ ] documentation!
+- [ ] unify how we log
+- [ ] unify how we configure
+- [ ] ensure all integration points use interfaces to support future flexibility and dependency injection
+	
+#### New Code
+- [ ] custom cert validation tools for QDN scheme? (Diogo)
+- [ ] engine refactor to isolate distribution code (Derek completing for 1.8)
+- [X] ~~image signing~~ Users will sign TUF targets. Functionally replaces image signing.		
+
+#### Acceptance Criteria
+- [ ] >80% test coverage
+
 ### Sprint Goals
 
 ***
