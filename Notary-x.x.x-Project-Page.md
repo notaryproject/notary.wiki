@@ -22,6 +22,7 @@ The scope of these changes will be limited to the docker push and docker pull co
   * [ ] Ship and deploy production ready versions of Notary Server and Rufus
 
 ### Low Level Breakdown
+***
 
 #### [gotuf](https://github.com/endophage/gotuf)
 - [X] CRITICAL: Re-enable expiry check in signature verification. It was disabled to test against the PyPI sample.
