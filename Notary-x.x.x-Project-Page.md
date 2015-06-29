@@ -7,7 +7,11 @@
 ### Release Goals
 
 ***
-- Release an “alpha” of a local key management tool that can sign and verify binary content. (Notary Released)
+
+#### Notary "Alpha"
+  * [X] Release an “alpha” of a local key management tool that can sign and verify binary content.
+
+
 - Update the docker client to accomodate signing and verification. The scope of these changes, for the 1.8 release will be limited to the docker push and docker pull commands as these represent publishing and acquiring data to and from the public internet where the highest probability of tampering exists. This involves:
   - Updates to the CLI client to interact with Notary Server.
   - Updates to the CLI to interact with the local key management tool.
