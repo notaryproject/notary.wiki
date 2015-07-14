@@ -45,7 +45,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [ ] client work (support export, etc)
 
 #### [Notary Library](https://github.com/docker/notary/)
-- [ ] add support for key expiration
+- [ ] add support for key export
 
 #### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
