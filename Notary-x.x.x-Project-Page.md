@@ -89,6 +89,8 @@ _(29 Jun 2015 - 10 Jul 2015)_
   * docker UX is PR-ed
   * docker cli integration of notary library is PR-ed
 
+#### Sprint 20 
+_(13 Jul 2015 - 24 Jul 2015)_
 
 ### Tracking
 
