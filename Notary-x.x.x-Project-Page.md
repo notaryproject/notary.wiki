@@ -47,6 +47,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 #### [Notary Library](https://github.com/docker/notary/)
 - [ ] test Publish
 - [ ] add support for key export
+- [ ] create keymanagement abstraction around keys (NotaryKeyManager)
 
 #### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
