@@ -38,24 +38,24 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] garant token authentication
 - [X] integration with rewritten TUF code
 - [X] finish and productionize "trustmanager" (key management client library/binary)
-- [ ] requires timestamping 
+- [X] requires timestamping 
 	
 #### [rufus](https://github.com/docker/rufus)
-- [ ] get rid of "TODOALGORITHM"
+- [X] get rid of "TODOALGORITHM"
 - [ ] sort out Diogo's "XXX Remove this before shipping" item(s)
 - [ ] update key ID generation to match TUF methodology.
 	
-#### [docker](https://github.com/docker/docker)
-- [ ] Integration of TUF client
-- [ ] Integration of trustmanager
-- [ ] Updates to client <-> daemon communication to use/support TUF verification and signing
-- [ ] Updates to push and pull commands to do signing and verification of TUF data
+#### [docker](https://github.com/docker/docker) (PRs are in)
+- [X] Integration of TUF client
+- [X] Integration of trustmanager
+- [ ] ~~Updates to client <-> daemon communication to use/support TUF verification and signing~~
+- [X] Updates to push and pull commands to do signing and verification of TUF data
 
 #### Cross Repo
 - [ ] unify data types (especially keys) between rufus, vetinari, and go-tuf
 - [ ] documentation!
 - [ ] unify how we log
-- [ ] unify how we configure
+- [X] unify how we configure - Viper
 - [ ] ensure all integration points use interfaces to support future flexibility and dependency injection
 	
 #### New Code
