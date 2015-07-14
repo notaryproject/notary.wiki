@@ -44,6 +44,8 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] get rid of "TODOALGORITHM"
 - [ ] sort out Diogo's "XXX Remove this before shipping" item(s)
 - [ ] update key ID generation to match TUF methodology.
+- [ ] add persistence
+- [ ] move into notary repo
 	
 #### [docker](https://github.com/docker/docker) (PRs are in)
 - [X] Integration of TUF client
