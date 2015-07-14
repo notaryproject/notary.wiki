@@ -33,19 +33,27 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] ~~integrate the idea of a caching location for the JSON files separate from the storage location of the unsigned targets~~ No longer required. The server will not deal in unsigned targets metadata.
 - [X] BONUS: add targets delegations, currently not supported
 	
-#### [Notary Server](https://github.com/docker/vetinari)
+#### [Notary Server](https://github.com/docker/notary)
 - [X] finish up the restart stuff to clean up old connections, possibly just integrate something pre-built
 - [X] garant token authentication
 - [X] integration with rewritten TUF code
 - [X] finish and productionize "trustmanager" (key management client library/binary)
 - [X] requires timestamping 
 	
-#### [rufus](https://github.com/docker/rufus)
+#### [Notary Client](https://github.com/docker/notary)
+- [ ] libnotary export encrypted private keys (optional with root)
+- [ ] client work (support export, etc)
+
+#### [Notary Library](https://github.com/docker/notary/)
+- [ ] add support for key expiration
+
+#### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
-- [ ] sort out Diogo's "XXX Remove this before shipping" item(s)
+- [X] sort out Diogo's "XXX Remove this before shipping" item(s)
 - [ ] update key ID generation to match TUF methodology.
-- [ ] add persistence
+- [ ] add persistence with encrypted storage of software private keys
 - [ ] move into notary repo
+- [ ] refactor cryptoservice to deduplicate with rufus (make rufus use data.KeyAlgorithms)
 	
 #### [docker](https://github.com/docker/docker) (PRs are in)
 - [X] Integration of TUF client
