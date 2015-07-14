@@ -48,6 +48,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [ ] test Publish
 - [ ] add support for key export
 - [ ] create keymanagement abstraction around keys (NotaryKeyManager)
+- [ ] review and document keychain validation process
 
 #### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
