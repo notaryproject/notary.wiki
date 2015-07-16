@@ -41,22 +41,23 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] requires timestamping 
 	
 #### [Notary Client](https://github.com/docker/notary)
-- [ ] libnotary export encrypted private keys (optional with root)
 - [ ] client work (support export, etc)
 
 #### [Notary Library](https://github.com/docker/notary/)
 - [ ] test Publish
-- [ ] add support for key export
-- [ ] create keymanagement abstraction around keys (NotaryKeyManager)
+- [X] add support for key export
+- [X] create keymanagement abstraction around keys (NotaryKeyManager)
+- [ ] Add support for targets encryption
 - [ ] review and document keychain validation process
 
 #### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
 - [X] sort out Diogo's "XXX Remove this before shipping" item(s)
-- [ ] update key ID generation to match TUF methodology.
+- [X] update key ID generation to match TUF methodology.
 - [ ] add persistence with encrypted storage of software private keys
-- [ ] move into notary repo
-- [ ] refactor cryptoservice to deduplicate with rufus (make rufus use data.KeyAlgorithms)
+- [X] move into notary repo
+- [ ] refactor cryptoservice to deduplicate with rufus
+- [X] make rufus use data.KeyAlgorithms
 	
 #### [docker](https://github.com/docker/docker) (PRs are in)
 - [X] Integration of TUF client
