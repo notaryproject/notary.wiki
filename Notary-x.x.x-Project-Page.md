@@ -44,11 +44,11 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [ ] client work (support export, etc)
 
 #### [Notary Library](https://github.com/docker/notary/)
-- [ ] test Publish
+- [X] test Publish
 - [X] add support for key export
 - [X] create keymanagement abstraction around keys (NotaryKeyManager)
 - [ ] Add support for targets encryption
-- [ ] review and document keychain validation process
+- [X] review and document keychain validation process
 
 #### [Notary Signer](https://github.com/docker/rufus)
 - [X] get rid of "TODOALGORITHM"
@@ -56,7 +56,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] update key ID generation to match TUF methodology.
 - [ ] add persistence with encrypted storage of software private keys
 - [X] move into notary repo
-- [ ] refactor cryptoservice to deduplicate with rufus
+- [X] refactor cryptoservice to deduplicate with rufus
 - [X] make rufus use data.KeyAlgorithms
 	
 #### [docker](https://github.com/docker/docker) (PRs are in)
@@ -66,11 +66,11 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] Updates to push and pull commands to do signing and verification of TUF data
 
 #### Cross Repo
-- [ ] unify data types (especially keys) between rufus, vetinari, and go-tuf
+- [X] unify data types (especially keys) between rufus, vetinari, and go-tuf
 - [ ] documentation!
-- [ ] unify how we log
+- [X] unify how we log
 - [X] unify how we configure - Viper
-- [ ] ensure all integration points use interfaces to support future flexibility and dependency injection
+- [X] ensure all integration points use interfaces to support future flexibility and dependency injection
 	
 #### New Code
 - [ ] custom cert validation tools for QDN scheme? (Diogo)
@@ -78,7 +78,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] ~~image signing~~ Users will sign TUF targets. Functionally replaces image signing.		
 
 #### Acceptance Criteria
-- [ ] >80% test coverage
+- [X] >80% test coverage
 
 ### Sprint Goals
 
