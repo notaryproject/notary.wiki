@@ -26,7 +26,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 
 ### FINAL TODOs FOR RELEASE:
 
-- [ ] Add key presistence with encryption to notary-signer.
+- [ ] Add key persistence with encryption to notary-signer.
 - [ ] Add upload validation to notary server (confirm TUF data is structurally correct and signed correctly).
 - [ ] Documentation (gotuf, notary-{server,signer,client}).
 - [ ] Sign all official repositories
