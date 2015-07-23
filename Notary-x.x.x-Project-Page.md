@@ -24,6 +24,12 @@ The scope of these changes will be limited to the docker push and docker pull co
 ### Low Level Breakdown
 ***
 
+### FINAL TODOs FOR RELEASE:
+
+- [ ] Add key presistence with encryption to notary-signer.
+- [ ] Add upload validation to notary server (confirm TUF data is structurally correct and signed correctly).
+- [ ] Documentation (gotuf, notary-{server,signer,client}).
+
 #### [gotuf](https://github.com/endophage/gotuf)
 - [X] CRITICAL: Re-enable expiry check in signature verification. It was disabled to test against the PyPI sample.
 - [X] rewrite repo.go 
@@ -41,13 +47,13 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] requires timestamping 
 	
 #### [Notary Client](https://github.com/docker/notary)
-- [ ] client work (support export, etc)
+- [X] client work (support export, etc)
 
 #### [Notary Library](https://github.com/docker/notary/)
 - [X] test Publish
 - [X] add support for key export
 - [X] create keymanagement abstraction around keys (NotaryKeyManager)
-- [ ] Add support for targets encryption
+- [X] Add support for targets key encryption
 - [X] review and document keychain validation process
 
 #### [Notary Signer](https://github.com/docker/rufus)
@@ -73,8 +79,8 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [X] ensure all integration points use interfaces to support future flexibility and dependency injection
 	
 #### New Code
-- [ ] custom cert validation tools for QDN scheme? (Diogo)
-- [ ] engine refactor to isolate distribution code (Derek completing for 1.8)
+- [X] custom cert validation tools for QDN scheme? (Diogo)
+- [X] engine refactor to isolate distribution code (Derek completing for 1.8)
 - [X] ~~image signing~~ Users will sign TUF targets. Functionally replaces image signing.		
 
 #### Acceptance Criteria
