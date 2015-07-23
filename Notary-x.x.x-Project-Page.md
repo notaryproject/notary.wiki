@@ -29,6 +29,7 @@ The scope of these changes will be limited to the docker push and docker pull co
 - [ ] Add key presistence with encryption to notary-signer.
 - [ ] Add upload validation to notary server (confirm TUF data is structurally correct and signed correctly).
 - [ ] Documentation (gotuf, notary-{server,signer,client}).
+- [ ] Sign all official repositories
 
 #### [gotuf](https://github.com/endophage/gotuf)
 - [X] CRITICAL: Re-enable expiry check in signature verification. It was disabled to test against the PyPI sample.
