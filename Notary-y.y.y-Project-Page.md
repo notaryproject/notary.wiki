@@ -1,16 +1,16 @@
 ### Schedule
 ***
 
-* 09/22/2015 - Code Freeze 
-* 10/13/2015 - Release 
+* 10/12/2015 - Code Freeze 
+* 10/29/2015 - Release 
 
 ### Release Goals
 ***
 
 ### Sprint Goals
 ***
-#### Sprint 24
-_(8 Sept 2015 - 18 Sept 2015)_
+#### Sprint 26
+_(5 Oct 2015 - 16 Oct 2015)_
 
 
 ### Tracking
