@@ -9,9 +9,6 @@
 
 ### Sprint Goals
 ***
-#### Sprint 26
-_(5 Oct 2015 - 16 Oct 2015)_
-
 
 ### Tracking
 
